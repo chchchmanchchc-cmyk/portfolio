@@ -23,6 +23,7 @@ section{margin-block:8px}
 .fiction{margin-top:36px;padding:18px;border:1px dashed var(--accent);border-radius:var(--radius);background:rgba(110,168,254,.06)}
 .badge{display:inline-block;font-size:.72rem;font-weight:600;text-transform:none;letter-spacing:0;color:#0f1115;background:var(--accent);border-radius:999px;padding:3px 10px;vertical-align:middle;margin-left:8px}
 .fiction h3{margin:1.2em 0 .5em;font-size:1.1rem}
+.card.empty{border-style:dashed;color:var(--muted);background:transparent}
 code{font-family:ui-monospace,Consolas,monospace;font-size:.88em;background:rgba(255,255,255,.06);padding:1px 5px;border-radius:5px}
 ul{padding-left:1.2em}
 ol{padding-left:1.2em}
